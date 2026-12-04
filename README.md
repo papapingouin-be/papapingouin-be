@@ -1,16 +1,22 @@
-## Hi there 👋
+# Laurent — Teacher, Tech Enthusiast & Digital Explorer
 
-<!--
-**papapingouin-be/papapingouin-be** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Teacher in science and industrial technology, Laurent works at the intersection of education, electrical engineering, computer science and artificial intelligence.
 
-Here are some ideas to get you started:
+Passionate about new technologies, he focuses on integrating them into teaching practice and building concrete digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of expertise and exploration
+
+- Technical and industrial education
+- Electricity, electronics and automation
+- Computer science, system and network administration
+- Software and web application development
+- Artificial intelligence, local models and autonomous agents
+- Virtualization, containerization and Homelab infrastructure
+- Technical simulation and interactive learning environments
+- Digital education and learning platforms
+- Open source, digital sovereignty and data protection
+
+Self-taught, curious and multidisciplinary, Laurent favors experimentation, understanding how things work, and learning by doing. His approach goes beyond using technology: he aims to understand it, adapt it, and turn it into real tools for passing on knowledge.
+
+- **Vision:** accessible, mastered and independent technology, in service of human intelligence and education.
+- 
